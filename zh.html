@@ -1,0 +1,380 @@
+<!--
+
+AN INTERACTIVE INTRODUCTION TO ATTRACTOR LANDSCAPES
+by Nicky Case | may 2018
+
+- - - - - - - - - - -
+
+FAN TRANSLATION GUIDE:
+https://github.com/ncase/attractors#how-to-translate
+
+Thank you for your help! There's only a small 800 words to translate this time.
+
+Before you translate:
+1) Look up the two-letter code of the language you're translating to:
+   https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes
+2) *COPY* index.html, and name the copy [two-letter-code].html
+   For example: de.html, ar.html, zh.html, etc...
+3) Translate *THAT* page. Do NOT modify the original index.html!
+
+I've marked what needs to be translated with big "TRANSLATE" comments.
+Ctrl+F for "TRANSLATE" in uppercase to see what parts need you!
+
+<3,
+~ Nicky Case
+
+-->
+
+<!DOCTYPE html>
+<html lang="zh-CN"> <!-- TRANSLATE: set 'lang' to the two-letter-code, same as your page name! -->
+
+<head>
+
+	<title>吸引子景观：一次互动入门</title> <!-- TRANSLATE -->
+
+	<!-- Meta -->
+	<meta content="text/html;charset=utf-8" http-equiv="Content-Type">
+	<meta content="utf-8" http-equiv="encoding">
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=640">
+	<link rel="icon" type="image/png" href="favicon.png">
+
+	<!-- Social Cards -->
+	<meta itemprop="name" content="吸引子景观：一次互动入门"> <!-- TRANSLATE 'content' -->
+	<meta itemprop="description" content="为什么事物会改变，或者不会"> <!-- TRANSLATE 'content' -->
+	<meta itemprop="image" content="https://ncase.me/attractors/social/thumbnail.png">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:title" content="吸引子景观：一次互动入门"> <!-- TRANSLATE 'content' -->
+	<meta name="twitter:description" content="为什么事物会改变，或者不会"> <!-- TRANSLATE 'content' -->
+	<meta name="twitter:image" content="https://ncase.me/attractors/social/thumbnail.png">
+	<meta property="og:title" content="吸引子景观：一次互动入门"> <!-- TRANSLATE 'content' -->
+	<meta property="og:type" content="website">
+	<meta property="og:image" content="https://ncase.me/attractors/social/thumbnail.png">
+	<meta property="og:description" content="为什么事物会改变，或者不会"> <!-- TRANSLATE 'content' -->
+
+	<!-- Style -->
+	<link rel="stylesheet" type="text/css" href="index.css">
+	<style>
+		html[lang="zh-CN"] body {
+			font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+			font-weight: 300;
+		}
+	</style>
+
+
+</head>
+
+<body>
+<div id="lang_switch" style="text-align:right; padding:10px 20px; font-size:0.9em;">
+	<a href="index.html">English</a> · <b>中文</b>
+</div>
+
+<!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+<!-- THE SPLASH TITLE/INTERACTIVE! Please TRANSLATE - - - - - -  -->
+<!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+
+<!-- Splash -->
+<div id="intro">
+	<iframe src="sim/splash/splash.html" style="width:100%; height:250px" height="250" scrolling="no"></iframe>
+<div id="intro_title">
+	<div>一次互动入门</div>
+	<div>吸引子景观</div>
+	<div>
+		游玩时间：约 5 分钟
+		&nbsp;·&nbsp;
+		作者：Nicky Case，2018 年 5 月
+		<!-- TRANSLATE: feel free to credit yourself as a translator! -->
+	</div>
+</div>
+</div>
+
+<!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+<!-- THE MAIN ARTICLE ITSELF! Please TRANSLATE - - - - - - - - - -->
+<!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+
+<div id="article">
+
+<p>
+一场和平运动与暴力和压迫抗争多年，却几乎什么都没改变。
+然后，<i>一切</i>都变了。
+</p>
+
+<p>
+为什么许多复杂系统——文化、环境、经济——在付出大量努力之后，
+似乎仍卡在原地（如果状态好，就叫「稳定」）？
+而为什么当改变<i>真的</i>发生时，它又似乎会在一瞬间连锁发生（如果结果坏，就叫「崩溃」）？
+</p>
+
+<p>
+有一个工具能帮我们理解这件事：
+<b>吸引子景观。</b> <img class="icon" src="icons/landscape.png"/>
+或者用不那么花哨的说法：「一个球滚过一些山坡」。
+这个工具最早来自物理学，
+后来也被用来理解遗传学、神经科学、政治联盟等等！
+</p>
+
+<p>
+我用一个环境例子来解释吸引子。
+假设你在一个又小又破的池塘里捕鱼。
+你很容易就能把鱼捞光……
+</p>
+
+<div class="caption">互动！点击按钮、拖动滑块：</div>
+<iframe src="sim/sim.html?mode=0" width="400" height="340" scrolling="no"></iframe>
+
+<p>
+幸运的是，鱼会繁殖，所以鱼群数量会随着时间恢复。
+不幸的是，<i>高于</i>某个阈值，鱼会因过度拥挤而死亡。
+更不幸的是，<i>低于</i>某个阈值，鱼又太稀少，繁殖速度赶不上死亡速度。
+</p>
+
+<p>现在，让我们带着这些「增长」与「死亡」的力量去捕鱼：</p>
+
+<iframe src="sim/sim.html?mode=1" width="400" height="380" scrolling="no"></iframe>
+
+<p>
+如果你捕得不太多，生态系统会一直「被吸引」到鱼群数量=70。
+这样捕鱼是可持续的！
+但捕得太多，生态系统就会被「吸引」到鱼群数量=0。
+你把鱼全捕绝了！
+</p>
+
+<p>
+什么都没怎么变。然后，一切都变了。
+</p>
+
+<p>
+这就是为什么鱼群数量=0 和 =70 被称为<b>吸引子</b>：
+因为它们把系统「吸引」过去。
+同样，鱼群数量=30 被称为<b>排斥子</b>：
+因为只要数量略低于或高于 30，就会被「排斥」离开 30。
+30 也被称为<b>临界点</b>，
+因为生态系统正是在这里从「70 吸引子」翻到「0 吸引子」。
+</p>
+
+<p>
+唉，太多字了。
+如果能直接<i>看见</i>系统在<i>所有</i>可能数量下的行为，不是很好吗？
+这正是吸引子景观的用处！
+如果把增长/死亡的速度 <img class="icon" src="icons/speed.png"/>
+变成一系列山坡 <img class="icon" src="icons/slopes.png"/>
+（速度越快，坡越陡），再在上面放一个球 <img class="icon" src="icons/ball.png"/>，
+就会得到类似这样的东西：
+</p>
+
+<iframe src="sim/sim.html?mode=2" width="400" height="340" scrolling="no"></iframe>
+<div style="text-align: center;
+    width: 400px;
+    margin: -0.55em auto 1.2em auto;
+    line-height: 1.3em;
+    font-size: 0.9em;">
+（注意：球 <img class="icon" src="icons/ball.png"/> 没有惯性。
+想象山坡上覆盖着黏稠的糖蜜之类的东西）
+</div>
+
+<p>
+现在，画成景观之后，看清系统的行为就很容易了！
+<b>山峰 <img class="icon" src="icons/mountain.png"/> 是排斥子</b>；
+<b>山谷 <img class="icon" src="icons/valley.png"/> 是吸引子</b>。
+</p>
+
+<p>
+山谷的<i>深度</i>，是逃离这个吸引子需要多少<b>能量</b>。
+（例如：鱼群数量=0 比 =70 更深；
+所以破坏一个生态系统比恢复它更容易。）
+</p>
+
+<p>
+山谷的<i>宽度</i>，叫做<b>吸引盆地</b>——
+也就是这个吸引子能「吸引」的范围。
+（例如：鱼群数量=70 的吸引盆地是 30&lt;数量≤100）
+</p>
+
+<p>
+（注意：我们的吸引子景观是二维的，因为我们只有一个参数：鱼群数量。
+如果有更多参数，就可以有三维、四维、五维甚至一百维的景观！
+在更高维度里，甚至会出现所谓的<b>奇异吸引子</b>……
+不过那是另一天的话题了。）
+</p>
+
+<p>
+在这个「球与山坡」的比喻里，捕鱼和放鱼，是你在试着<i>移动球</i>。
+但如果你能<i>移动山坡</i>呢？
+在这个捕鱼例子里，那意味着改变生态系统的吸引子，
+比如重新引入捕食者、增加植物等等。
+</p>
+
+<iframe src="sim/sim.html?mode=3" width="400" height="400" scrolling="no"></iframe>
+
+<p>
+如果你只移动球，它可能还是会回到某个吸引子。
+但如果你移动<i>山坡</i>，你的改变就会留下来！
+你改变的是系统本身。
+</p>
+
+<p>
+再看几个不是捕鱼的例子，
+展示吸引子景观确实是理解系统的强大方式。
+下面几个来自真实的学术论文（你能看出来它们来自学术界，
+因为看起来很有 PowerPoint 味）：
+</p>
+
+<div class="gallery" id="gallery">
+
+<div>
+<img src="img/epigenetics.png"/>
+<b>表观遗传学</b>：干细胞如何变成特化细胞
+<a target="_blank" href="https://www.researchgate.net/figure/Figure-71-The-Epigenetic-Landscape_261438206_fig1">（来源）</a>
+</div>
+
+<div>
+<img src="img/neuroscience.png"/>
+<b>神经科学</b>：神经刺激如何把大脑从一个稳定的不健康状态，带到稳定的健康状态。
+<a target="_blank" href="https://www.researchgate.net/figure/Attractor-landscape-pre-post-therapeutic-stimulation-A-Before-stimulation-both-the_269872878">（来源）</a>
+</div>
+
+<div>
+<img src="img/polisci.png"/>
+<b>政治学</b>：「预测」二战期间可能的政治联盟
+<a target="_blank" href="https://www.cambridge.org/core/journals/british-journal-of-political-science/article/a-landscape-theory-of-aggregation/FD47AD49C7DAC524152F2F9CDFC0DBC5">（来源）</a>
+</div>
+
+<div>
+<img src="img/peace.png"/>
+<b>和平研究</b>：和平不只是没有战争——它们是不同的吸引子！
+<a target="_blank" href="https://www.fivepercentbook.com/">（来源）</a>
+</div>
+
+</div>
+
+<p>
+最后，再看看我们的捕鱼模拟，把所有部分放在一起！
+</p>
+
+<iframe src="sim/sim.html?mode=4" width="400" height="600" scrolling="no"></iframe>
+
+<p>所以，下次你想知道为什么事情卡在某种状态时，可以想想：</p>
+
+<ul>
+<li>这个系统的「吸引子」是什么？</li>
+<li>山谷有多「深」？（越深越难逃离）</li>
+<li>山谷有多「宽」？（越宽，吸引范围越大）</li>
+<li>
+我们能不能不只移动球，而是<i>移动山坡</i>？
+（改变底层系统）
+</li>
+</ul>
+
+<p>
+如果你有时对世界感到沮丧，请记住：
+对许多系统来说，在很长一段时间里，什么都没怎么变。
+</p>
+
+<p>
+然后，一切都变了。
+</p>
+
+</div>
+
+<!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  -->
+<!-- TRANSLATE THESE! These are the labels for the simulations... -->
+<!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  -->
+
+<div style="display:none">
+	<span id="label_population">
+		鱼群数量：
+	</span>
+	<span id="label_catchFish">
+		– 捕鱼！
+	</span>
+	<span id="label_releaseFish">
+		+ 放鱼！
+	</span>
+	<span id="label_underpopulation">
+		因数量过少<br>而死亡
+	</span>
+	<span id="label_overpopulation">
+		因数量过多<br>而死亡
+	</span>
+	<span id="label_population_grows">
+		鱼群<br>增长！
+	</span>
+</div>
+
+
+<!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+<!-- THE CREDITS! Please TRANSLATE - - - - - - - - - - - - - -   -->
+<!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+
+<div id="credits">
+<div id="credits_content">
+
+<span style="font-size:30px">
+创建者：Nicky Case
+</span>
+<br>
+<a target="_blank" href="https://ncase.me/">
+玩我的其他游戏和作品
+</a>
+·
+<a target="_blank" href="https://twitter.com/ncasenmare">
+@ncasenmare
+</a>
+
+<br><br>
+<span style="font-size:0.85em">
+原作者：Nicky Case (ncase.me) | CC0 1.0 公共领域贡献 | 基于公共领域豁免协议免费分享<br>
+Original work by Nicky Case (ncase.me), released under CC0 1.0.<br>
+中文翻译：Nicky Case 中文科普计划 · 原文：<a href="https://ncase.me/attractors/" target="_blank">ncase.me/attractors</a>
+</span>
+
+<br><br>
+
+<i>吸引子景观</i> 是开源的。
+<a target="_blank" href="https://github.com/ncase/attractors">
+在 GitHub 上获取代码！
+</a>
+
+<br><br>
+
+民间翻译：
+<a href="index.html">English</a>,
+<b>中文</b>,
+<a href="es.html">Español</a>,
+<a href="es2.html">Español #2</a>,
+<a href="fr.html">Français</a>,
+<a href="de.html">Deutsch</a>,
+<a href="ru.html">Русский</a>,
+<a href="fi.html">Suomen kieli</a>
+
+<br><br>
+
+感谢我在 Patreon 上的支持者，
+他们帮助我制作这样免费、开源、教育性的游戏式作品！
+<a target="_blank" href="https://patreon.com/ncase">
+（在 Patreon 上支持我？）
+</a>
+
+<!-- no need to translate this, it's just a list of names -->
+<div id="patreon_supporters">
+3blue1brown <br>aaron z. lewis<br>Aaron <br>Aatish Bhatia<br>Abdallah AbuHashem<br>Abhishek Modi<br>Adam Keys<br>Adam Zeiner<br>Aditya Bhargava<br>Ahti Ahde<br>Aiden Clack<br>Aiman Josefsson<br>Aimee Jarboe<br>Albert Wang<br>Alejandra Canahui<br>Alejo Amiras<br>Alex Dytrych<br>Alex G<br>Alex Mesoudi<br>Alex Mole<br>Alex Sanchez<br>Alexander Roiatchki<br>Alexander Vakrilov<br>Alexander Zacherl<br>Alison Hansel<br>Allison Clift-Jennings<br>Amy Fuchs<br>Amy Traylor<br>André Cerqueira<br>Andrea Di Biagio<br>Andrew Grondin<br>Andrew <br>Andy Ellis<br>Andy <br>Anh-Tuan TRAN<br>Animation at Work<br>Anna Novak Vanclova<br>Annie Li<br>Ansh Patel<br>Anshul Dhawan<br>Anthony Chivetta<br>Anthony Pecorella<br>Aran Jäger<br>Aria Minaei<br>Artemiy Solopov<br>Artwalks Europe<br>Arvind Thyagarajan<br>Aschelon <br>Ashwin Menon<br>Audrey Penven<br>Austin Bell<br>Aygox <br>Bastien Auda<br>Belinda <br>ben fei<br>Ben Hughes<br>Ben Kraft<br>Ben Mathes<br>Ben Walker<br>Benjamin Lindsay<br>Berbank <br>Betsy Cannon<br>Bill <br>Billy Daly<br>Billy Madison<br>Bob Koutsky<br>Bob Wise<br>Bohdan Makohin<br>Boondoggle <br>Brandon <br>Brent Werness<br>Brian Lange<br>Brian Wu<br>Brian Zindler<br>Brian <br>Brian <br>Brianna Bergen<br>Brie Code<br>Bruce Steinberg<br>Bruno Chagas Macedo Carvalho<br>Bruno Guerrero<br>Bryan Bell<br>Buster Benson<br>C <br>Caelyn McAulay<br>Caio Vinicius do Nascimento<br>Can Sucullu<br>caretcaret <br>Carmen <br>Cary Huang<br>Caryn Vainio<br>Casey Ross<br>Caspar Siebel<br>Cathy Deng<br>Ceceron44 <br>Chad Sansing<br>Charlie McIlwain<br>Charlie Stigler<br>charline bernt<br>Chris Hallacy<br>Chris Hull<br>Chris Makler<br>Chris Ploeg<br>Chris Said<br>Christian <br>Christopher Ferrie<br>Christopher Rodier<br>Christopher <br>Claire <br>Clive Freeman<br>Colin Anderson<br>Colin Liotta<br>Colin <br>Colin <br>Colton Neves<br>Cora Liang<br>Cort Stratton<br>count <br>Craig Protzel<br>Craig Steele<br>Cristian Consonni<br>Cristy Stone<br>Cuauhtemoc Moreno<br>Curtis Frye<br>Cyrus Levy<br>Da LIberman<br>Dag Frode Solberg<br>Dan Sanderson<br>Daniel Horowitz<br>Daniel Shiffman<br>Daniel Teitelbaum<br>Daniel <br>Danny Hansen<br>Dave McClure<br>Dave Tu<br>David Durant<br>David E Weekly<br>David Goehring<br>David Mora<br>David Sallmann<br>David Smit<br>Davide 'Folletto' Casali<br>Deea Doca<br>Dev Narayan<br>Diana Hughes<br>Dina Dreams<br>Dinos Papadopoulos<br>dominc <br>Domingo Gallardo<br>Dominik Schmid<br>Duilio Palacios<br>Dusk Ho<br>Dylan Field<br>Dylan Meconis<br>Eddie <br>Eli Jeschke<br>elmar schlueter<br>emily hutchison<br>Emma Hogeterp<br>Emma McMillan<br>Eric Chisholm<br>Eric Willisson<br>Erick Eduardo Lopez Nava<br>Erik Asmussen<br>Erik Bjäreholt<br>Erik Schluntz<br>Erin <br>Eugene Chan<br>Evan Rocha<br>Evan Shulman<br>Fabio Utzig<br>Fahrstuhl <br>Fanboat <br>Fergus O'Reilly<br>Fiona Nielsen<br>Flip Kromer<br>Florencia Herra Vega<br>Forrest Oliphant<br>Frank Leon Rose<br>Fred Ehrsam<br>Fred Tschepp<br>Freddie Firth<br>Fritz Solares<br>Gabriel Barbosa Nunes<br>Gaëtan Voyer-Perrault<br>Gary Cygiel<br>Gaurav Chande<br>Géraud <br>Gerrit Essmann<br>Ges Gu<br>Giovan <br>Glen E. Ivey<br>Grävling <br>Green <br>Greg Nelson<br>Grimy <br>Gui Ambros<br>GuruJ <br>Haider Imam<br>Hampus Jakobsson<br>Han Yu<br>Harry Brisson<br>Hed Bar-Nissan<br>Henry Kee Tay<br>Henry Reich<br>Hilary Fried<br>Holly Dowell<br>Iago Medeiros Cordeiro<br>Iain Kirkpatrick<br>Ian Keyworth<br>Idahosa Ness<br>Igor Krawczuk<br>IndustrialRobot <br>iphenox <br>István Hamar<br>Itay <br>Ivan Gromov<br>Ivar Troost<br>Ivo Murrell<br>J. Hu<br>Jaakko <br>Jack <br>Jack <br>Jacob Christian Munch-Andersen<br>Jacob Feala<br>Jacob James Leaney<br>Jacob Magnusson<br>Jacob Peets<br>Jacopo Cascioli<br>Jacques Frechet<br>Jaïn van Nigtevegt<br>Jake Brownson<br>Jake Formosa<br>James Drake<br>James Harris<br>James Hogan<br>James Law<br>James Zaki<br>Jamie Wong<br>Jamieson Taylor<br>Jan Kölling<br>Janusz Leidgens<br>Jared Cosulich<br>Jarom """Solar"""" Norris"""<br>Jasmine Ren<br>Jason Brennan<br>Jason Crawford<br>Jay Parchure<br>Jean-Eudes Denis<br>Jeanne Kramer-Smyth<br>Jeff Lindsay<br>Jeff Long<br>Jeff McLean<br>Jelena Sporin<br>Jesper the End<br>Jess Fang<br>Jessica Osio<br>JMyong <br>Joaquin Zamora<br>Joe Mou<br>Joe Sevits<br>Joe Shumaker<br>Joel <br>Johannes Wärn<br>John Colagioia<br>John Hergenroeder<br>john mabey<br>John Muller<br>John S Stout<br>John Skarha<br>John <br>John_Ca <br>Johnny Owens<br>Jon Gill<br>Jonathan Ng<br>Jonathan <br>Josef Komenda<br>Joseph Fridman<br>Josh 'Cheeseness' Bush<br>Josh Comeau<br>Josh Koenig<br>Josh Leong<br>Josh <br>Joshua Horowitz<br>Juan Ignacio Terraza<br>Julie Franke<br>Juliette Duizabo<br>Justin Hsia<br>Justin <br>kaigani turner<br>Kailys <br>kaitlin smith<br>Karen Cooper<br>Karen Haldrup Lund Jakobsen<br>Karishma Bhatia<br>Karlin Fox<br>Kat Lo<br>Kat Suricata<br>Kate Fractal<br>Kathryn Long<br>Keith Olson<br>Kelvin Nishikawa<br>Ken Schafer<br>Kendra Lockman<br>Kevin McGillivray<br>Kevin Richardson<br>Kevin Zollman<br>Kevin <br>Kim Wood<br>Kira Mosher Kroger<br>Krystal McDonald<br>Kumara Uttara<br>kyrd9 <br>Kyros Koh<br>Landy Manderson<br>Laria <br>Laura Baldwin<br>Laura <br>Laurent Couvidou<br>Lawrence <br>Layla <br>Leopard Dan<br>Leslie Robinson<br>LexsZero <br>Linda Liukas<br>Lining Wang<br>ljt <br>Lucas Garron<br>Luis Hernandez<br>Luiza Johnstone<br>Lukas Wegmann<br>Luming Hao<br>Lutz F. Krebs<br>M <br>Maciej <br>Maic Lopez Saenz<br>Malcolm Ocean<br>Marc Marasco<br>Marçal Mora<br>Marco Leal<br>Marconi Pereira<br>Marcus Round<br>Margaret Monahan<br>Marie-Noelle Wurm<br>Mark Trexler<br>Mark Wilson<br>Martin Pitt<br>Martyna Wasiluk<br>Mary Bush<br>Matt Hughes<br>Matthew Campbell<br>Matthew McAteer<br>Matthew Weber<br>Matthew Zhang<br>Mauricio Arreola-Garcia<br>Maxim Sidorov<br>Maxime Madeck<br>May-Li Khoe<br>Mekki MacAulay<br>mga <br>Michael Donatz<br>Michael Duke`<br>Michael Handler<br>Michael Holkesvik<br>Michael Huff<br>Michael LaHood<br>Michael Merchant<br>Michael Steele<br>Michal Kren<br>Miguel Puche-Alonso<br>Miguel Sicart<br>Mikayla Hutchinson<br>Mike Brown<br>Mike Gifford<br>Mikey <br>Mikhail <br>Mikkel Snyder<br>Milan Pingel<br>Milica Vlajkovic<br>Molly Jameson<br>Molly McFadden<br>Monika Denes<br>Mustafa Alic<br>Nacho Lasheras<br>Naomi Alderman<br>Nat Alison<br>Natalie Rothfels<br>Natalie Sun<br>Neema a<br>Neil Halloran<br>Nelson Crespo<br>Nick Gallegos<br>Nick Ketter<br>Nick Schrag<br>Nick <br>Nico Orrù<br>Nikita <br>Nikki <br>Nimrod Kimhi<br>Nishanth Sudharsanam<br>Noah Greeno<br>Noah Richards<br>Noah Swartz<br>Noel <br>Nouscentric <br>null <br>Olha Dziuba<br>Olivier Grondin<br>Orta Therox<br>Pablo Molins<br>Pankesh Bamotra<br>Pat Mächler<br>Patrick Belanger<br>Patrick Bobell<br>Patrick Henderson<br>Pau Pereira Batlle<br>Paul d'Aoust<br>Paul Sztajer<br>Paweł Kondzior<br>Peter Kadlot<br>Peter McEvoy<br>Phil Dougherty<br>Philip White<br>Piotr Migdal<br>postmillenial <br>Pyves & Ran<br>Quartz <br>Rae McIntosh<br>Rafael F.Font<br>Ragethe <br>Rajen Savjani<br>Raphael D'Amico<br>Raphael Schweikert<br>raspbeguy <br>Raymond Keller<br>Rayne Catseye<br>Rebecca Niles<br>Rebecca Wigandt<br>Reed Copperstrand<br>Richard Hackathorn<br>Rishi <br>Rob McKaughan<br>Rob Napier<br>Robert Aran<br>Robert Duncan<br>Rodolfo Maximiano<br>Rodrigo Furtado<br>Rohit Bhat<br>Roland Tanglao<br>Rory Sutherland<br>Rupert Moore<br>Russell Johnson<br>Ryan Barker<br>Ryan Barnard<br>S Smith<br>SailEars <br>Sal Go<br>Sam Anderson<br>Sam Dorios<br>Sam Maynard<br>Sam Prinssen<br>Sam Remis<br>Samira Nedungadi<br>Sarah Barbour<br>sarah mathys<br>SB Sigma<br>Schalli <br>Scott Donaldson<br>Scott Price<br>Sean Riley<br>Seanny123 <br>Sébastien Samson<br>Serena Casanova<br>Sergiy Protsiv<br>Serguei Filimonov<br>settworks <br>Seung Uk Jang<br>ShadowSandbag <br>Shai Yanovski<br>Shakir Alshareef<br>ShaoThing Teoh<br>Shaun Lee<br>Shreeya Goel<br>Shreyas <br>Sid <br>Sigpipe <br>Silviu Străliciuc<br>Simon the James the Edwards<br>Sina Khanifar<br>Sky Wickenden<br>Skylar Little<br>sl <br>Slava Romanovsky<br>Srini Kadamati<br>Stay Forever<br>Stefano Baccianella<br>Stefano Cecere<br>Steffen J. Roth<br>Steve Krouse<br>Steve Marinconz<br>Steve Ryman<br>Steve Waldman<br>Steven Lisgo<br>Steven S<br>Sylvain Francis<br>Syria Carys Sirlay<br>T <br>Tal Rotbart<br>Tamara Manik-Perlman<br>Tamir Bahar<br>Tara Zuber<br>Taylor Sarrafian<br>Teodor Zhechev<br>Thibaut Renaux<br>Thomas Ballinger<br>Thomas Chapeaux<br>Thompson Usiyan<br>Tim Doedtmann<br>toby schachman<br>Todd Siegel<br>Tom Lieber<br>Tom Lowenthal<br>Tom Striker<br>Tommy Maranges<br>Toph Tucker<br>Traci Lawson<br>Travis Ross<br>Trevor Haldenby<br>Tudor Stincescu<br>Tyler Singer-Clark<br>Upidaisy <br>Vamsi Sakhamuri<br>Vanessa <br>Victor Lopez<br>Viktor Szathmáry<br>Vincent Verhoeven<br>Vladimir Parkhomenko<br>Wick Perry<br>Will Harper<br>William B Everett<br>William O'Hanley<br>William Robinson<br>Woo-Kyeong Choi<br>workroomprds <br>Wouter Slegers<br>Xavier Lambein<br>Xinyi Jiang<br>Xudong Yang<br>Yates Buckley<br>Yu-Han Kuo<br>Yury Melnichek<br>Zach Smith<br>Zack Thornton<br>Zan Armstrong<br>Zsolt Kocsi<br>영석 윤
+</div>
+
+<br>
+
+另外，特别感谢我的试玩者：
+<br>
+<div class="credits_names">
+Adam Pearce · Hamish Todd · Jack Schaedler · Joshua Horowitz · Max Kreminski · Toph Tucker
+</div>
+
+<br>
+
+</div>
+</div>
+
+<script src="index.js"></script>
+
+</body>
+
+</html>
