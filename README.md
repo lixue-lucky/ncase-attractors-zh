@@ -1,3 +1,25 @@
+# 吸引子景观交互简介（简体中文版）
+
+> **项目已归档（Archived）**：本仓库已于 2026-12-07 停止更新与维护，在线交互页面仍可正常免费访问。
+
+### 在线体验（约 5 分钟）
+
+- **简体中文版**：https://lixue-lucky.github.io/ncase-attractors-zh/zh.html
+- **英文版（本仓库）**：https://lixue-lucky.github.io/ncase-attractors-zh/
+- **原作官网**：https://ncase.me/attractors/ · **上游源码**：https://github.com/ncase/attractors
+
+### 关于本译本
+
+本仓库基于 Nicky Case 于 2018 年发布的公共领域交互作品 *An Interactive Introduction to Attractor Landscapes* 制作简体中文译本（`zh.html`），保留了全部 5 个交互式模拟与中英双语切换。
+
+### 版权与署名
+
+- 原作者：Nicky Case (ncase.me) | CC0 1.0 公共领域贡献 | 基于公共领域豁免协议免费分享
+- Original author: Nicky Case (ncase.me) | CC0 1.0 Public Domain Dedication | Shared freely under the public domain waiver
+- 本项目的简体中文翻译同样以 CC0 1.0 贡献至公共领域；页面内使用的第三方音效沿用下方原 Creative Commons 许可署名。
+
+---
+
 # An Interactive Introduction to Attractor Landscapes
 
 ### [play here](http://ncase.me/attractors/) (playing time: ~5 min)
